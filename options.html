@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MCQ Solver Settings</title>
+    <style>
+        body { font-family: sans-serif; padding: 10px; width: 400px; }
+        div { margin-bottom: 10px; }
+        label { display: block; margin-bottom: 5px; }
+        input { width: 95%; padding: 8px; }
+        button { padding: 10px 15px; cursor: pointer; }
+        #status { margin-top: 10px; color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Settings</h1>
+    <div>
+        <label for="endpoint">Azure Endpoint URL:</label>
+        <input type="text" id="endpoint" placeholder="https://your-resource.openai.azure.com/...">
+    </div>
+    <div>
+        <label for="apiKey">API Key:</label>
+        <input type="password" id="apiKey">
+    </div>
+    <button id="save">Save</button>
+    <div id="status"></div>
+    <script src="options.js"></script>
+</body>
+</html>

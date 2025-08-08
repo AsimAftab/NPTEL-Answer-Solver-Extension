@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "MCQ Auto-Solver",
+  "version": "1.0",
+  "description": "Automatically answers MCQs on a page using GPT-4.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+ "host_permissions": [
+  "*://*.openai.azure.com/*",
+  "*://onlinecourses.nptel.ac.in/*"
+],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  }
+}
